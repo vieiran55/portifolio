@@ -1,42 +1,7 @@
 [
-  {
-    "titulo": "Citsmart",
-    "image": "/images/citsmart.png",
-    "hover": "/images/citsmart.png",
-    "skills": ["react", "next", "ts", "sass", "tailwind"],
-    "github": "#",
-    "site": "https://citsmart.com.br"
-  },
-  {
-    "titulo": "Transparência TJGO",
-    "image": "/images/transparencia.png",
-    "hover": "/images/transparencia.png",
-    "skills": ["react", "next", "ts", "sass", "tailwind"],
-    "github": "#",
-    "site": "https://transparencia.tjgo.jus.br"
-  },
-  {
-    "titulo": "Sinajuve",
-    "image": "/images/sinajuve.png",
-    "hover": "/images/sinajuve.png",
-    "skills": ["react", "next", "ts", "sass", "tailwind"],
-    "github": "#",
-    "site": "https://sinajuve.juventude.gov.br/home"
-  },
-  {
-    "titulo": "IDJOVEM",
-    "image": "/images/idjovem.png",
-    "hover": "/images/idjovem.png",
-    "skills": ["react", "next", "ts", "sass", "tailwind"],
-    "github": "#",
-    "site": "https://idjovem.juventude.gov.br"
-  },
-  {
-    "titulo": "Aprimora Conhecimento",
-    "image": "/images/aprimora.png",
-    "hover": "/images/aprimora.png",
-    "skills": ["react", "next", "ts", "sass", "tailwind"],
-    "github": "#",
-    "site": "https://aprimoraconhecimento.vercel.app"
-  }
+  { "titulo": "CitSmart", "descricao": "Plataforma ITSM de gerenciamento de serviços de TI.", "imagem": "/images/citsmart.webp", "site": "https://citsmart.com.br" },
+  { "titulo": "Transparência TJGO", "descricao": "Portal da Transparência do Tribunal de Justiça de Goiás.", "imagem": "/images/transparencia.webp", "site": "https://transparencia.tjgo.jus.br" },
+  { "titulo": "Sinajuve", "descricao": "Sistema Nacional de Juventude, do Governo Federal.", "imagem": "/images/sinajuve.webp", "site": "https://sinajuve.juventude.gov.br/home" },
+  { "titulo": "ID Jovem", "descricao": "Portal e aplicativo de emissão da carteirinha do ID Jovem.", "imagem": "/images/idjovem.webp", "site": "https://idjovem.juventude.gov.br" },
+  { "titulo": "Aprimora Conhecimento", "descricao": "Interfaces em React e Next.js e APIs em Node.js com Prisma.", "imagem": "/images/aprimora.webp", "site": "https://aprimoraconhecimento.vercel.app" }
 ]
