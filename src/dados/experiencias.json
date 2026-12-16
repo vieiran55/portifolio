@@ -1,0 +1,67 @@
+[
+  {
+    "empresa": "Tribunal de Justiça de Goiás / UFG",
+    "cargo": "Desenvolvedor Full Stack · Residência em TI",
+    "periodo": "jan/2025 – atual",
+    "contexto": "Diretoria-Geral, Coordenação de Sistemas Administrativos",
+    "atividades": [
+      "Desenvolvo de ponta a ponta, no backend (Java 25, Spring Boot) e no frontend (React, TypeScript), em 13 sistemas administrativos e financeiros da Diretoria-Geral: Orçamento, Transparência, Parcelamento de Débitos, Cobranças, Frotas, ConnectTJ, Hub DG, NotificaTJ, Controle de Acesso, Transferência de Débitos, Gestão de Contratações e Prestação de Contas do Auxílio Saúde.",
+      "Construí módulos do Orçamento (dotações, suplementações, reservas e limites de compra direta) e APIs e telas do portal da Transparência do TJGO: contratos com exportação para Excel e PDF, Plano de Contratações Anual, consultas e audiências públicas, ouvidoria e lotação de pessoal.",
+      "Participei da automação do Parcelamento de Débitos: atualização das parcelas e do status dos débitos pelos índices oficiais (IPCA e SELIC via API do Banco Central), arredondamento das parcelas, simulações, baixas e sincronização das guias do ProJudi.",
+      "Participei da criação de dois sistemas: Cobranças (projeto base com Spring Boot, Docker, PostgreSQL e Flyway, e importação de débitos do ProJudi) e NotificaTJ (agendamento de notificações por e-mail e push via Firebase).",
+      "Desenvolvi integrações do ConnectTJ com PROAD (sessão cifrada com JWE), ProJudi/PDPJ, ReceitaWS, Patrimônio, SIEDOS, NEO e RH, e rotinas agendadas com JobRunr que sincronizam o sistema de Frotas com essas bases.",
+      "Implementei controle de acesso com roles granulares no Keycloak (backend e frontend) e corrigi a perda de sessão ao abrir recursos em nova aba, com login silencioso no SSO.",
+      "Contribuí com a qualidade da plataforma: atualização para Java 25 e Spring Boot 4.1, auditoria com JaVers em 5 sistemas (com otimização de desempenho), correção de apontamentos do Semgrep (SAST), monitoramento com GlitchTip e testes unitários que revelaram e corrigiram bugs."
+    ]
+  },
+  {
+    "empresa": "Central IT",
+    "cargo": "Analista Desenvolvedor de Sistemas Pleno",
+    "periodo": "jul/2024 – atual",
+    "contexto": "Soluções de gerenciamento de serviços de TI para tribunal superior, tribunal regional do trabalho e Ministério da Saúde",
+    "atividades": [
+      "Desenvolvi soluções para os processos ITIL na plataforma ITSM CitSmart: atendimento e chamados (incidentes e requisições), problemas, mudanças, configuração, conhecimento, nível de serviço, catálogo de serviços e portfólio, com entregas documentadas de ponta a ponta (requisitos, plano, testes com evidências e publicação).",
+      "Modernizei 11 telas legadas de um tribunal superior, reescritas como aplicações React + Vite com filtros e paginação no servidor e exportação CSV/Excel, validadas lado a lado com o legado; uma das consultas, que passava de 60 segundos, passou a rodar numa única passada.",
+      "Consolidei 22 indicadores de SLA contratuais numa única aplicação com views SQL compartilhadas (PostgreSQL), validados um a um com o legado; corrigi falhas de cálculo que distorciam a medição do contrato e reestruturei consultas pesadas em etapas materializadas para eliminar timeouts.",
+      "Construí ferramentas de gestão de chamados: monitor de chamados com diagnósticos, diagrama de chamados vinculados, pesquisa de satisfação com reenvio de e-mails e, para um tribunal regional, exclusão controlada de agendamentos vinculados a chamados, com exclusão lógica e trilha de auditoria.",
+      "Desenvolvi painéis de problemas, conhecimento, mudanças e baseline de itens de configuração, dashboards de projetos, a gestão do PDTIC com credenciais via Keycloak e o catálogo do portal de serviços do Ministério da Saúde."
+    ]
+  },
+  {
+    "empresa": "Instituto Federal de Goiás · ID Jovem (Governo Federal)",
+    "cargo": "Pesquisador Desenvolvedor Full Stack",
+    "periodo": "mai/2024 – mai/2026",
+    "contexto": "Bolsa de pesquisa, 20 h/semana",
+    "atividades": [
+      "Participei do projeto desde a prova de conceito e a arquitetura inicial do novo ID Jovem (Laravel 11, React/TypeScript e React Native/Expo), em praticamente todas as sprints do portal e do aplicativo, numa plataforma com cerca de 1,5 milhão de carteirinhas emitidas.",
+      "Implementei a emissão da carteirinha no portal e a API de emissão do aplicativo, a regra reutilizável de elegibilidade (apto/inapto) e as integrações com Gov.br, Receita Federal e CadÚnico, com métricas de sucesso e falha num dashboard do administrador.",
+      "Reforcei a segurança: token nas rotas públicas do portal e do app, parâmetros privados, sanitização no front e no back, padronização e unicidade do QR Code (com tratamento das duplicidades em produção) e descadastro da newsletter resistente a robôs.",
+      "Evoluí o módulo de atendimento ao cidadão e ao empresário (filtro por atendente, histórico por CPF/NIS, aviso de mensagens novas, acompanhamento sem login, paginação para dezenas de milhares de páginas) e fiz a validação que permitiu publicá-lo em produção.",
+      "Criei a atualização forçada dos dados do CadÚnico com log de auditoria e o cadastro de relatórios do Power BI por perfil, que dispensou deploy para publicar novos links.",
+      "Cuidei da qualidade: testes unitários e E2E com Codeception, camada de API da SPA centralizada e tipada, acessibilidade (leitor de tela NVDA, ferramenta para dislexia), correção do travamento do app no iOS em produção e code review."
+    ]
+  },
+  {
+    "empresa": "Aprimora Conhecimento",
+    "cargo": "Desenvolvedor Web Full Stack",
+    "periodo": "jan/2024 – jun/2024",
+    "contexto": "Voluntário, remoto",
+    "atividades": [
+      "Desenvolvi APIs em Node.js, Express e TypeScript com Prisma, interfaces em React e Next.js e bancos MySQL e PostgreSQL."
+    ]
+  },
+  {
+    "empresa": "Exército Brasileiro · 2º Centro de Geoinformação",
+    "cargo": "Técnico de Informática · 3º Sargento",
+    "periodo": "mar/2011 – fev/2019",
+    "contexto": "Seção de informática",
+    "atividades": [
+      "Atuei por 8 anos na seção de informática da unidade, como 3º sargento técnico, no suporte aos usuários e na manutenção da infraestrutura de TI.",
+      "Participei dos pregões de aquisição de soluções de TI e atuei na fiscalização dos contratos, acompanhando a execução dos serviços contratados.",
+      "Administrei os servidores Windows e Linux da unidade: compartilhamento de arquivos (Samba), diretório e autenticação centralizada (OpenLDAP), DNS, DHCP e proxy.",
+      "Fui responsável pela implantação e manutenção dos sistemas corporativos do Exército na unidade, como o SisBol (boletim interno) e o SPED (protocolo eletrônico de documentos), e pela manutenção do site e da intranet.",
+      "Mantive a telefonia VoIP e o ambiente de virtualização da unidade.",
+      "Respondi pela chefia da seção por cerca de um ano, na ausência dos superiores, coordenando a equipe de 5 militares."
+    ]
+  }
+]

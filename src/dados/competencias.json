@@ -1,0 +1,22 @@
+[
+  {
+    "categoria": "Backend",
+    "itens": ["Java 25", "Spring Boot 3.5/4.1", "Spring Security", "Spring Data JPA", "APIs REST", "OpenFeign", "MapStruct", "Maven", "JobRunr", "PHP/Laravel", "Node.js"]
+  },
+  {
+    "categoria": "Frontend",
+    "itens": ["React", "TypeScript", "Vite", "TanStack Query", "Angular", "React Native"]
+  },
+  {
+    "categoria": "Dados",
+    "itens": ["PostgreSQL", "SQL (CTEs, views, otimização)", "Flyway", "Modelagem de dados", "MySQL", "ClickHouse"]
+  },
+  {
+    "categoria": "Segurança e qualidade",
+    "itens": ["Keycloak (OAuth 2.0, OpenID Connect, SSO, RBAC)", "JWT/JWE", "JaVers", "Semgrep", "JUnit", "Testcontainers", "Codeception", "GlitchTip/Sentry", "Code review"]
+  },
+  {
+    "categoria": "Infraestrutura e serviços",
+    "itens": ["Docker", "Git", "GitLab CI", "Linux", "MinIO", "Firebase", "ITIL 4", "CitSmart", "Scrum"]
+  }
+]
